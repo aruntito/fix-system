@@ -1,8 +1,8 @@
-# fix-the-system-not-the-page
+# fix-system
 
-An Agent Skill: Fix UI, theme and branding at the shared system layer, verified across every route.
+An Agent Skill: Fix UI, design and branding at the shared system layer instead of page by page. Use when pages look inconsistent, theme or branding differs across screens, a header or component behaves differently per page, or an AI keeps patching individual pages.
 
-Part of the 14-skill kit built around the mistakes everyone makes with AI.
+Part of the 99-skill locked one-stop kit at aruntito/skills, built around the mistakes everyone makes with AI.
 
 ## Install: per AI, not one global process
 
@@ -11,9 +11,9 @@ The skill content is the same everywhere. Installation is not: each AI has its o
 For agents supported by the `npx skills` CLI, install this dedicated repo with your agent's flag, for example:
 
 ```bash
-npx skills add aruntito/fix-the-system-not-the-page -a claude-code
-npx skills add aruntito/fix-the-system-not-the-page -a codex
-npx skills add aruntito/fix-the-system-not-the-page -a cursor
+npx skills add aruntito/fix-system -a claude-code
+npx skills add aruntito/fix-system -a codex
+npx skills add aruntito/fix-system -a cursor
 ```
 
 Plain Markdown with YAML frontmatter, no dependencies.
@@ -26,4 +26,4 @@ This skill is part of [aruntito/skills](https://github.com/aruntito/skills), the
 
 MIT. See [LICENSE](LICENSE).
 
-By [Arun Dharavath](https://github.com/aruntito), Founder & CEO of TITORA.
+Fix UI, design and branding at the shared system layer instead of page by page. Use when pages look inconsistent, theme or branding differs across screens, a header or component behaves differently per page, or an AI keeps patching individual pages. Covers: Name the system; Audit every surface; Fix in the shared layer; Never substitute brand assets.** Use the owner's designed logo,. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
